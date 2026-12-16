@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "trial code"
+abstract: >-
+  Prints 'trial code'
+authors:
+  - family-names: Das
+    given-names: Arnab
+    orcid: "https://orcid.org/0000-0002-8722-9056"
+    affiliation: "Department of Chemistry, University of Massachusetts Amherst"
+version: 1.0.0
+doi: 10.5281/zenodo.25267801
+date-released: 2026-12-16
+license: MIT
+repository-code: "https://github.com/arnabdaschem/gaussian-geom"
+url: "https://arnabdas.net/code/"
+keywords:
+  - Gaussian
+  - Gaussian 09
+  - Gaussian 16
+  - computational chemistry
+  - DFT
+  - geometry optimization
+  - potential energy scan
+  - Perl
